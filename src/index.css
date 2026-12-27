@@ -1,0 +1,16 @@
+:root{color-scheme:dark;--bg:#14112b;--panel:#231e47;--ink:#f4f2ff;--hot:#ffd23f}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Sarabun",system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+.host{max-width:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:24px}
+@media(max-width:800px){.host{grid-template-columns:1fr}}
+.video,.video iframe{width:100%;aspect-ratio:16/9;border:0}
+:fullscreen .video,:fullscreen iframe{height:100vh}
+button,input,select{font:inherit;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #4b4285;background:var(--panel);color:var(--ink)}
+button{cursor:pointer;margin:2px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
+.bar input{flex:1;min-width:140px}
+ul{list-style:none;padding:0}
+li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--panel)}
+li img{width:64px}li span{flex:1;min-width:0}small{display:block;opacity:.7}
+.now{color:var(--hot)}
+.qr{background:#fff;width:max-content;padding:8px}
